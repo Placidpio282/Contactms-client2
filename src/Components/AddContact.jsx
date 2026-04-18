@@ -20,7 +20,7 @@ const AddContact = () => {
 
     const handleSumbit = (e) => {
         e.preventDefault()
-        axios.post('http://127.0.0.1:3000/contactmsyt/add-contact', values, {
+        axios.post('https://contactms-api-green.vercel.app/contactmsyt/add-contact', values, {
             headers: {
                 Authorization: `Berear ${localStorage.getItem('token')}`
             }
